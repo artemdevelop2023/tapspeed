@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cseaw5i3jhwu6"]
+
+[ext_resource type="Script" uid="uid://jbrwwp8vc3v" path="res://scripts/ball.gd" id="1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 32.0
+
+[node name="Ball" type="Area2D" unique_id=763637571]
+script = ExtResource("1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1498273438]
+shape = SubResource("CircleShape2D_1")

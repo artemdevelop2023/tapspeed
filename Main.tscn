@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://uirut8m1ku3b"]
+
+[ext_resource type="Script" uid="uid://dyfg78jyy0sdg" path="res://scripts/main.gd" id="1_glv2v"]
+[ext_resource type="Script" uid="uid://cludyje0cn6mn" path="res://scripts/bg.gd" id="2_uu6xs"]
+[ext_resource type="AudioStream" uid="uid://ck6ir5uep3yfy" path="res://assets/audio/bgm_space.ogg" id="3_r0du0"]
+
+[node name="Main" type="Node2D" unique_id=1020028551]
+script = ExtResource("1_glv2v")
+
+[node name="BG" type="Node2D" parent="." unique_id=1995644349]
+script = ExtResource("2_uu6xs")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=2053085266]
+offset_left = 329.0
+offset_top = 160.0
+offset_right = 436.0
+offset_bottom = 244.0
+
+[node name="TimerLabel" type="Label" parent="." unique_id=284995961]
+offset_left = 819.0
+offset_top = 146.0
+offset_right = 959.0
+offset_bottom = 254.0
+
+[node name="TapButton" type="Button" parent="." unique_id=622355344]
+offset_left = 506.0
+offset_top = 535.0
+offset_right = 703.0
+offset_bottom = 592.0
+focus_mode = 0
+text = "TAP"
+
+[node name="FX" type="Node2D" parent="." unique_id=25846860]
+
+[node name="SFXPop" type="AudioStreamPlayer" parent="." unique_id=1457666365]
+
+[node name="BGM" type="AudioStreamPlayer" parent="." unique_id=977660398]
+stream = ExtResource("3_r0du0")
+volume_db = -3.0

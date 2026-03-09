@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cimmqqc8kt81n"]
+
+[ext_resource type="Script" uid="uid://pktnngccx5aj" path="res://scripts/ring_fx.gd" id="1_evi6k"]
+
+[node name="RingFX" type="Node2D" unique_id=1950611564]
+script = ExtResource("1_evi6k")
