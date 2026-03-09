@@ -1,0 +1,33 @@
+# Godot 4+ generated files and caches
+.godot/
+*.import
+*.ctex
+*.import.md5
+*.res
+*.tres
+*.uid
+*.uid.import
+
+# Editor configs and temp files
+*.cfg
+*.editstate
+*.folding
+*.cache
+*.res-folding-*
+
+# Imported assets (Godot regenerates them)
+assets/**/*.import
+assets/**/*.ctex
+assets/**/*.md5
+
+# Build/export folders (если будешь экспортировать APK)
+export/
+build/
+android/
+ios/
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
